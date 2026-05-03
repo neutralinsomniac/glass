@@ -1,3 +1,7 @@
 glass
 *.o
 CLAUDE.md
+
+# nix stuff
+.direnv
+result

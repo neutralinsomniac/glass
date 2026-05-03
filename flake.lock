@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "glyph": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1777813453,
+        "narHash": "sha256-o1Ip97Eb678DP6K9I7X1lXnbGnJvdEKL9rUfH11FDpA=",
+        "owner": "isene",
+        "repo": "glyph",
+        "rev": "a2d3ab7023881ff13f6cc51c9756121da9f1d58e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "isene",
+        "repo": "glyph",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1777578337,
+        "narHash": "sha256-Ad49moKWeXtKBJNy2ebiTQUEgdLyvGmTeykAQ9xM+Z4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "15f4ee454b1dce334612fa6843b3e05cf546efab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "glyph": "glyph",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
